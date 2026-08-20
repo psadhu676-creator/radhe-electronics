@@ -1,1 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Radhe Electronics | Palitana</title>
 
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#fffdf5;
+  color:#202020;
+}
+
+header{
+  background:#fff;
+  padding:18px 6%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border-bottom:1px solid #ddd;
+  position:sticky;
+  top:0;
+  z-index:10;
+}
+
+.logo{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  font-size:25px;
+  font-weight:bold;
+}
+
+.logo-box{
+  width:48px;
+  height:48px;
+  background:#ffd21a;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-weight:bold;
+  border:2px solid #222;
+}
+
+nav a{
+  color:#222;
+  text-decoration:none;
+  margin-left:25px;
+  font-weight:bold;
+}
+
+.hero{
+  padding:80px 7%;
+  background:linear-gradient(135deg,#fffdf5 60%,#ffd21a 60%);
+}
+
+.small{
+  color:#b18a00;
+  letter-spacing:4px;
+  font-weight:bold;
+  font-size:14px;
+  margin-bottom:20px;
+}
+
+h1{
+  font-family:Georgia,serif;
+  font-size:65px;
+  line-height:1;
+  max-width:750px;
+  margin-bottom:25px;
+}
+
+.hero p{
+  font-size:19px;
+  line-height:1.7;
+  max-width:650px;
+  color:#555;
+}
+
+.buttons{
+  margin-top:30px;
+  display:flex;
+  gap:15px;
+  flex-wrap:wrap;
+}
+
+.btn{
+  padding:17px 28px;
+  text-decoration:none;
+  font-weight:bold;
+  display:inline-block;
+  border:2px solid #222;
+}
+
+.call{
+  background:#222;
+  color:white;
+}
+
+.whatsapp{
+  background:#ffd21a;
+  color:#222;
+}
+
+section{
+  padding:70px 7%;
+}
+
+.title{
+  font-family:Georgia,serif;
+  font-size:42px;
+  margin-bottom:12px;
+}
+
+.subtitle{
+  color:#666;
+  margin-bottom:35px;
+}
+
+.products{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:20px;
+}
+
+.card{
+  background:white;
+  border:1px solid #ddd;
+  padding:28px 20px;
+  text-align:center;
+  transition:.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 10px 25px #ddd;
+}
+
+.icon{
+  font-size:55px;
+  margin-bottom:20px;
+}
+
+.card h3{
+  font-size:22px;
+  margin-bottom:10px;
+}
+
+.card p{
+  color:#666;
+  line-height:1.5;
+}
+
+.trust{
+  background:#222;
+  color:white;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+}
+
+.trust-box{
+  padding:25px;
+  border-left:3px solid #ffd21a;
+}
+
+.trust-box h3{
+  color:#ffd21a;
+  margin-bottom:10px;
+}
+
+.contact{
+  background:#ffd21a;
+  text-align:center;
+}
+
+.contact h2{
+  font-family:Georgia,serif;
+  font-size:42px;
+  margin-bottom:15px;
+}
+
+footer{
+  background:#171717;
+  color:white;
+  text-align:center;
+  padding:30px;
+}
+
+footer span{
+  color:#ffd21a;
+}
+
+@media(max-width:800px){
+  nav{
+    display:none;
+  }
+
+  h1{
+    font-size:46px;
+  }
+
+  .hero{
+    background:#fffdf5;
+  }
+
+  .products{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .trust{
+    grid-template-columns:1fr;
+  }
+}
+
+@media(max-width:500px){
+  .products{
+    grid-template-columns:1fr;
+  }
+
+  h1{
+    font-size:40px;
+  }
+
+  section{
+    padding:50px 5%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    <div class="logo-box">RE</div>
+    <div>Radhe Electronics</div>
+  </div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#products">Products</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+
+  <div class="small">RADHE ELECTRONICS • PALITANA</div>
+
+  <h1>Bring the <i>cinema</i> home.</h1>
+
+  <p>
+    32" થી 75" સુધીના Smart TV — તમારા ઘર માટે perfect picture,
+    perfect size અને honest guidance. આવો, compare કરીએ અને best price પર લઈ જઈએ.
+  </p>
+
+  <div class="buttons">
+    <!-- અહીં તમારો ફોન નંબર નાખવો -->
+    <a class="btn call" href="tel:+91XXXXXXXXXX">☎ Call Showroom</a>
+
+    <!-- અહીં તમારો WhatsApp નંબર નાખવો -->
+    <a class="btn whatsapp" href="https://wa.me/91XXXXXXXXXX">
+      💬 WhatsApp Us
+    </a>
+  </div>
+
+</section>
+
+<section id="products">
+
+  <div class="small">WHAT WE OFFER</div>
+  <h2 class="title">Our Products</h2>
+  <p class="subtitle">તમારી જરૂરિયાત પ્રમાણે યોગ્ય product પસંદ કરવામાં અમે મદદ કરીશું.</p>
+
+  <div class="products">
+
+    <div class="card">
+      <div class="icon">📺</div>
+      <h3>Smart TV</h3>
+      <p>32" થી 75" સુધીના Smart & 4K TV.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">❄️</div>
+      <h3>AC</h3>
+      <p>ઘર અને ઓફિસ માટે energy efficient AC.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🧊</div>
+      <h3>Refrigerator</h3>
+      <p>Modern અને energy saving refrigerators.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🫧</div>
+      <h3>Washing Machine</h3>
+      <p>Automatic અને powerful washing machines.</p>
+    </div>
+
+  </div>
+
+</section>
+
+<section class="trust">
+
+  <div class="trust-box">
+    <h3>✓ Trusted Advice</h3>
+    <p>તમારી જરૂરિયાત પ્રમાણે સાચી સલાહ.</p>
+  </div>
+
+  <div class="trust-box">
+    <h3>✓ Best Price</h3>
+    <p>Best price માટે યોગ્ય assistance.</p>
+  </div>
+
+  <div class="trust-box">
+    <h3>✓ Local Service</h3>
+    <p>Palitana માં local support અને guidance.</p>
+  </div>
+
+</section>
+
+<section class="contact" id="contact">
+
+  <h2>Let's bring it home.</h2>
+
+  <p>TV અથવા Electronics માટે આજે જ અમારો સંપર્ક કરો.</p>
+
+  <div class="buttons" style="justify-content:center;">
+
+    <a class="btn call" href="tel:+91XXXXXXXXXX">
+      ☎ Call Now
+    </a>
+
+    <a class="btn" href="https://wa.me/91XXXXXXXXXX" style="background:#fff;">
+      💬 WhatsApp
+    </a>
+
+  </div>
+
+</section>
+
+<footer>
+  © 2026 <span>Radhe Electronics</span> • Palitana
+</footer>
+
+</body>
+</html>
